@@ -1,0 +1,23 @@
+01: Oque é uma variave.
+R: É um espaço que e nomeado, e poder ser usado para amarzenar dados(como numeros ou textos) que podem ser alterados durante a execução de um programa.
+
+02: Diferença entre let, var e const
+R: var, let e const no JavaScript é o escopo (onde a variavel é acessivel) e a mutabilidade (se ela pode mudar de valor). var tem escopo  de função/global e permite reatribuição, enquanto let e const possuem escopo de bloco. const não permite reatribuição, ideal para valores contantes ao contrario de let.
+
+03: Oque é uma função
+R: Uma função é um bloco de código reutilizável, projetado para realizar uma tarefa específica, permitindo organizar melhor o código, evitar repetição e facilitar a manutenção.
+
+04: Oque é uma array?
+R: É uma estrutura de dados fundamental usada para armazenar uma coleção ordenada de elementos (valores ou objetos) em uma única variável. Eles são organizados em posições sequenciais, geralmente acessadas por um índice numérico que começa em 0. Essencial para organizar listas, como produtos ou nomes.
+
+05: Oque é um objeto.
+Um objeto em programação, especificamente na Programação Orientada a Objetos (POO), é uma instância concreta de uma classe, agindo como uma unidade autônoma que combina dados (atributos) e comportamentos (métodos).
+
+06: O que é uma condição (if/else)?
+R: Uma condição if/else é uma estrutura de controle de fluxo na programação que permite que o propio programa tomar decisões.
+
+07: O que é um laço de repetição?
+R: Os loops são estruturas essencias  na parte da programção que permitem executar um mesmo bloco de código várias vezes seguidas enquanto uma condição especificamente for verdadeira.
+
+08: O que é JSON?
+R: É um formato mas leve de intercâmbio de dados, baseado em texto, usado para armazenar e transfroma informações.
